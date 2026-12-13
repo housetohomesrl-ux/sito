@@ -982,22 +982,22 @@ const CARDS = {
   m:{ tag:"Il mutuo", title:"Un mutuo all'altezza della casa che sogni",
       doubt:"«Il mutuo e i miei risparmi basteranno per la casa che desidero?»",
       sum:"La banca valuta la casa già ristrutturata: il mutuo segue il valore della casa finita, e i lavori sono già nel prezzo.",
-      img:["../assets/media/orti-soggiorno-prima.jpg","../assets/media/orti-soggiorno-dopo.jpg"], where:"Via degli Orti, Bologna",
+      img:["../assets/media/orti-soggiorno-prima.jpg","../assets/media/orti-soggiorno-dopo.jpg"], where:"Bologna",
       body:R=>[solMutuo(), stepsAcquisto(R)] },
   v:{ tag:"La casa da vendere", title:"La tua casa nuova ti aspetta, mentre vendi la tua",
       doubt:"«Prima devo vendere casa mia, e i tempi giocano contro di me.»",
       sum:"Acquistiamo la casa che hai scelto e la teniamo per te mentre vendi la tua. Quando hai venduto, entri subito.",
-      img:["../assets/media/lavori/b-orti-cucina-prima.jpg","../assets/media/lavori/b-orti-soggiorno-dopo.jpg"], where:"Via degli Orti, Bologna",
+      img:["../assets/media/lavori/b-orti-cucina-prima.jpg","../assets/media/lavori/b-orti-soggiorno-dopo.jpg"], where:"Bologna",
       body:R=>[solVendita(), stepsAcquisto(R)] },
   r:{ tag:"La ristrutturazione", title:"La casa come la sogni, senza sorprese",
       doubt:"«Non so quanto costerà, né quando sarà pronta.»",
       sum:"Progetto insieme, preventivo chiaro e un prezzo che non cambia. Paghi 25% alla firma, 50% a metà lavori, 25% alla fine dei lavori.",
-      img:["../assets/media/orti-bagno-prima.jpg","../assets/media/orti-bagno-dopo.jpg"], where:"Via degli Orti, Bologna",
+      img:["../assets/media/orti-bagno-prima.jpg","../assets/media/orti-bagno-dopo.jpg"], where:"Bologna",
       body:()=>[solRistrutturazione()] },
   a:{ tag:"La strada giusta per te", title:"Compri tu, noi la ristrutturiamo",
       doubt:"«Voglio la casa che sogno, con conti chiari.»",
       sum:"Scegli la casa da ristrutturare che fa per te e la compri tu. Noi la trasformiamo come la desideri, con conti chiari.",
-      img:["../assets/media/tosarelli-prima.jpg","../assets/media/tosarelli-dopo.jpg"], where:"Via Tosarelli, Zola Predosa",
+      img:["../assets/media/tosarelli-prima.jpg","../assets/media/tosarelli-dopo.jpg"], where:"Zola Predosa",
       body:()=>[solAltraStrada(), solRistrutturazione()] }
 };
 let detail = null;
@@ -1194,7 +1194,7 @@ function detailView(k){
       el("figure",{},el("img",{src:c.img[0],alt:"La casa prima dei lavori"}),el("figcaption",{},"La casa che guardi oggi")),
       el("figure",{class:"after"},el("img",{src:c.img[1],alt:"La stessa casa dopo i lavori"}),el("figcaption",{},"Quella che potrai avere"))
     ),
-    el("p",{class:"small"},"Un lavoro reale di HOUSETOHOME: "+c.where+"."),
+    el("p",{class:"small"},"Un lavoro reale di HOUSETOHOME a "+c.where+"."),
     c.body(R),
     contactBlock()
   ));

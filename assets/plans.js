@@ -11,7 +11,7 @@
     function show(i) {
       tabs.querySelectorAll("button").forEach(function (b, j) { b.setAttribute("aria-selected", String(i === j)); });
       var it = imgs[i];
-      stage.innerHTML = '<img src="' + it[1] + '" alt="Planimetria di ' + name + ' ' + it[0].toLowerCase() + ' dei lavori" loading="lazy">';
+      stage.innerHTML = '<img src="' + it[1] + '" alt="Planimetria della casa di ' + name + ', ' + it[0].toLowerCase() + ' dei lavori" loading="lazy">';
       note.textContent = {"Dopo": "Il progetto.", "Prima": "Lo stato di fatto, com'era la casa prima dei lavori.", "Lavorazioni": "In rosso i muri nuovi, in giallo i muri demoliti."}[it[0]] || "";
     }
     imgs.forEach(function (it, i) {
